@@ -1,41 +1,48 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
-
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+const EVOLVIX_BLUE = '#0084FF';
+const EVOLVIX_PINK = '#E966A0';
+const TEXT_MUTED_DARK = '#94A3B8';
+const TEXT_MUTED_LIGHT = '#64748B';
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    text: '#0F172A',
+    textMuted: TEXT_MUTED_LIGHT,
+    background: '#F8FAFC',
+    surface: '#FFFFFF',
+    card: '#F1F5F9',
+    border: '#E2E8F0',
+    tint: EVOLVIX_BLUE,
+    icon: '#64748B',
+    tabIconDefault: '#94A3B8',
+    tabIconSelected: EVOLVIX_BLUE,
+    gradientBtn: [EVOLVIX_BLUE, EVOLVIX_PINK],
+    accentPink: EVOLVIX_PINK,
+    accentBlue: EVOLVIX_BLUE,
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    text: '#FFFFFF',
+    textMuted: TEXT_MUTED_DARK,
+    background: '#0B0F19',
+    surface: '#121826',
+    card: '#1A2333',
+    border: '#1E293B',
+    tint: '#FFFFFF',
+    icon: '#94A3B8',
+    tabIconDefault: '#475569',
+    tabIconSelected: EVOLVIX_BLUE,
+    gradientBtn: [EVOLVIX_BLUE, EVOLVIX_PINK],
+    accentPink: EVOLVIX_PINK,
+    accentBlue: EVOLVIX_BLUE,
   },
 };
 
 export const Fonts = Platform.select({
   ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
     sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
     serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
     rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
     mono: 'ui-monospace',
   },
   default: {
@@ -47,7 +54,7 @@ export const Fonts = Platform.select({
   web: {
     sans: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
     serif: "Georgia, 'Times New Roman', serif",
-    rounded: "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif",
-    mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
+    rounded: "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, sans-serif",
+    mono: "SFMono-Regular, Menlo, Monaco, Consolas, monospace",
   },
 });
